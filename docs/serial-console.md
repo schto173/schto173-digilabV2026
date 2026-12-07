@@ -135,7 +135,7 @@ The PC must always use the same speed as the Pi.
 | Boot messages but no login | `serial-getty@ttyAMA0` not running: `systemctl status serial-getty@ttyAMA0` |
 | Login prompt but typing does nothing | PC TX not reaching Pi RX (pin 10) |
 
-The test rig in this repo does not use GPIO14 or 15, so serial and the rig work together.
+The DigiLab Test flow does not use GPIO14 or 15, so serial and the flow work together.
 
 ## Alternative
 

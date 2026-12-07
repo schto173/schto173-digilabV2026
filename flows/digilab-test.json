@@ -1,15 +1,15 @@
 [
   {
-    "id": "hwtestrig_tab000",
+    "id": "digilabtest_tab0",
     "type": "tab",
-    "label": "HW Test Rig",
+    "label": "DigiLab Test",
     "disabled": false,
     "info": "Raspberry Pi 5 hardware test bench: OLED, BME280, ADS1115 joystick, D-pad, traffic light, WS2812 ring.\nSee README.md in the repo for wiring and setup."
   },
   {
     "id": "groupx0000000005",
     "type": "group",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "name": "0 · Settings",
     "info": "",
     "style": {
@@ -33,7 +33,7 @@
   {
     "id": "groupx0000000014",
     "type": "group",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "name": "1 · OLED SSD1306 (I2C 0x3C)",
     "info": "",
     "style": {
@@ -66,7 +66,7 @@
   {
     "id": "groupx000000001e",
     "type": "group",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "name": "2 · BME/BMP280 (I2C 0x76)",
     "info": "",
     "style": {
@@ -95,7 +95,7 @@
   {
     "id": "groupx000000002d",
     "type": "group",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "name": "3 · Joystick via ADS1115 (I2C 0x48)",
     "info": "",
     "style": {
@@ -129,7 +129,7 @@
   {
     "id": "groupx000000003f",
     "type": "group",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "name": "4 · D-pad buttons (GPIO)",
     "info": "",
     "style": {
@@ -166,7 +166,7 @@
   {
     "id": "groupx000000005c",
     "type": "group",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "name": "5 · Traffic light (GPIO 24 / 23 / 18)",
     "info": "",
     "style": {
@@ -214,7 +214,7 @@
   {
     "id": "groupx000000006f",
     "type": "group",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "name": "6 · WS2812 ring (12 LEDs, SPI MOSI)",
     "info": "",
     "style": {
@@ -252,7 +252,7 @@
   {
     "id": "groupx0000000072",
     "type": "group",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "name": "7 · Errors",
     "info": "",
     "style": {
@@ -293,7 +293,7 @@
     "x": 160,
     "y": 80,
     "id": "inject0000000001",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000002"
@@ -398,7 +398,7 @@
     "x": 380,
     "y": 80,
     "id": "change0000000002",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou0000000003"
@@ -418,17 +418,17 @@
     "x": 590,
     "y": 80,
     "id": "linkou0000000003",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx0000000005"
   },
   {
     "type": "comment",
-    "name": "Edit the settings node to tune the rig",
+    "name": "Edit the settings node to tune the test",
     "info": "All tunable values are stored in **flow context** by one change node.\nEvery other node reads them with `$flowContext('name')` (JSONata) or `flow.get('name')` (function).\n\n| setting | meaning |\n|---|---|\n| ledBrightness | 0..1, used by the custom ring modes (temperature, compass) |\n| ringModes | order of the ring modes cycled with UP / DOWN |\n| btnPressedLevel | GPIO level when a button is pressed (0 = buttons to GND with pull-up) |\n| joyRange | volts from centre to end stop (1.65 for a 3.3 V joystick) |\n| joyDeadzone | % around centre treated as 0 |\n| joyInvertX / joyInvertY | flip an axis |\n| calibrate | true = take the next joystick reading as centre |\n\nOpen the *Context Data* sidebar → Flow to watch these values live.",
     "x": 380,
     "y": 130,
     "id": "commen0000000004",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx0000000005"
   },
   {
@@ -458,7 +458,7 @@
       ]
     ],
     "id": "linkin0000000007",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx0000000014"
   },
   {
@@ -474,7 +474,7 @@
     "x": 1430,
     "y": 80,
     "id": "rbexxx0000000008",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "string0000000009"
@@ -489,7 +489,7 @@
     "x": 1620,
     "y": 80,
     "id": "string0000000009",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx0000000014"
   },
@@ -508,7 +508,7 @@
       ]
     ],
     "id": "linkin000000000a",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx0000000014"
   },
   {
@@ -518,7 +518,7 @@
     "x": 1440,
     "y": 140,
     "id": "clearx000000000b",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx0000000014"
   },
@@ -540,7 +540,7 @@
     "x": 1430,
     "y": 200,
     "id": "delayx000000000c",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change000000000d",
@@ -564,7 +564,7 @@
         "t": "set",
         "p": "payload",
         "pt": "msg",
-        "to": "{\"x\": 1, \"y\": 1, \"text\": $pad(\" HW TEST RIG  Pi 5\", 20)}",
+        "to": "{\"x\": 1, \"y\": 1, \"text\": $pad(\" DIGILAB TEST  Pi 5\", 20)}",
         "tot": "jsonata"
       }
     ],
@@ -576,7 +576,7 @@
     "x": 1620,
     "y": 180,
     "id": "change000000000d",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou000000000f"
@@ -611,7 +611,7 @@
     "x": 1620,
     "y": 220,
     "id": "change000000000e",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou000000000f"
@@ -629,7 +629,7 @@
     "x": 1790,
     "y": 200,
     "id": "linkou000000000f",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx0000000014"
   },
   {
@@ -646,7 +646,7 @@
       ]
     ],
     "id": "linkin0000000010",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx0000000014"
   },
   {
@@ -676,7 +676,7 @@
     "x": 1440,
     "y": 300,
     "id": "change0000000011",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "invert0000000012"
@@ -691,7 +691,7 @@
     "x": 1630,
     "y": 300,
     "id": "invert0000000012",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx0000000014"
   },
@@ -702,7 +702,7 @@
     "x": 1440,
     "y": 360,
     "id": "commen0000000013",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx0000000014"
   },
   {
@@ -727,7 +727,7 @@
     "x": 160,
     "y": 300,
     "id": "inject0000000015",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "bmexxx0000000016"
@@ -746,7 +746,7 @@
     "x": 360,
     "y": 300,
     "id": "bmexxx0000000016",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "switch0000000017",
@@ -771,7 +771,7 @@
     "x": 570,
     "y": 300,
     "id": "switch0000000017",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000019",
@@ -795,7 +795,7 @@
     "x": 570,
     "y": 250,
     "id": "debugx0000000018",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx000000001e"
   },
@@ -826,7 +826,7 @@
     "x": 800,
     "y": 280,
     "id": "change0000000019",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou000000001b"
@@ -861,7 +861,7 @@
     "x": 800,
     "y": 320,
     "id": "change000000001a",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou000000001b"
@@ -879,7 +879,7 @@
     "x": 990,
     "y": 300,
     "id": "linkou000000001b",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000001e"
   },
   {
@@ -892,7 +892,7 @@
     "x": 800,
     "y": 370,
     "id": "linkou000000001c",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000001e"
   },
   {
@@ -902,7 +902,7 @@
     "x": 360,
     "y": 420,
     "id": "commen000000001d",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000001e"
   },
   {
@@ -927,7 +927,7 @@
     "x": 160,
     "y": 560,
     "id": "inject000000001f",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "adsxic0000000020"
@@ -957,7 +957,7 @@
     "x": 370,
     "y": 560,
     "id": "adsxic0000000020",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000021"
@@ -992,7 +992,7 @@
     "x": 640,
     "y": 560,
     "id": "change0000000021",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "switch0000000022"
@@ -1019,7 +1019,7 @@
     "x": 850,
     "y": 560,
     "id": "switch0000000022",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000023"
@@ -1064,7 +1064,7 @@
     "x": 1040,
     "y": 520,
     "id": "change0000000023",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx000000002d"
   },
@@ -1088,7 +1088,7 @@
     "x": 1060,
     "y": 600,
     "id": "change0000000024",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "rbexxx0000000025"
@@ -1109,7 +1109,7 @@
     "x": 1250,
     "y": 600,
     "id": "rbexxx0000000025",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000026",
@@ -1146,7 +1146,7 @@
     "x": 1440,
     "y": 560,
     "id": "change0000000026",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou0000000027"
@@ -1164,7 +1164,7 @@
     "x": 1630,
     "y": 560,
     "id": "linkou0000000027",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000002d"
   },
   {
@@ -1177,7 +1177,7 @@
     "x": 1440,
     "y": 640,
     "id": "linkou0000000028",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000002d"
   },
   {
@@ -1194,7 +1194,7 @@
     "x": 1440,
     "y": 600,
     "id": "debugx0000000029",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx000000002d"
   },
@@ -1212,7 +1212,7 @@
       ]
     ],
     "id": "linkin000000002a",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000002d"
   },
   {
@@ -1235,7 +1235,7 @@
     "x": 600,
     "y": 720,
     "id": "change000000002b",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx000000002d"
   },
@@ -1246,7 +1246,7 @@
     "x": 400,
     "y": 780,
     "id": "commen000000002c",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000002d"
   },
   {
@@ -1260,7 +1260,7 @@
     "x": 180,
     "y": 900,
     "id": "rpigpi000000002e",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000033"
@@ -1279,7 +1279,7 @@
     "x": 180,
     "y": 945,
     "id": "rpigpi000000002f",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000033"
@@ -1298,7 +1298,7 @@
     "x": 180,
     "y": 990,
     "id": "rpigpi0000000030",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000033"
@@ -1317,7 +1317,7 @@
     "x": 180,
     "y": 1035,
     "id": "rpigpi0000000031",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000033"
@@ -1336,7 +1336,7 @@
     "x": 180,
     "y": 1080,
     "id": "rpigpi0000000032",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000033"
@@ -1371,7 +1371,7 @@
     "x": 430,
     "y": 990,
     "id": "change0000000033",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000034",
@@ -1408,7 +1408,7 @@
     "x": 660,
     "y": 940,
     "id": "change0000000034",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou0000000035"
@@ -1426,7 +1426,7 @@
     "x": 850,
     "y": 940,
     "id": "linkou0000000035",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000003f"
   },
   {
@@ -1445,7 +1445,7 @@
     "x": 640,
     "y": 1000,
     "id": "switch0000000036",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "switch0000000038"
@@ -1467,7 +1467,7 @@
     "x": 640,
     "y": 1050,
     "id": "debugx0000000037",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx000000003f"
   },
@@ -1509,7 +1509,7 @@
     "x": 830,
     "y": 1020,
     "id": "switch0000000038",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou0000000039"
@@ -1539,7 +1539,7 @@
     "x": 1020,
     "y": 960,
     "id": "linkou0000000039",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000003f"
   },
   {
@@ -1552,7 +1552,7 @@
     "x": 1020,
     "y": 990,
     "id": "linkou000000003a",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000003f"
   },
   {
@@ -1565,7 +1565,7 @@
     "x": 1020,
     "y": 1020,
     "id": "linkou000000003b",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000003f"
   },
   {
@@ -1578,7 +1578,7 @@
     "x": 1020,
     "y": 1050,
     "id": "linkou000000003c",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000003f"
   },
   {
@@ -1591,7 +1591,7 @@
     "x": 1020,
     "y": 1080,
     "id": "linkou000000003d",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000003f"
   },
   {
@@ -1601,7 +1601,7 @@
     "x": 430,
     "y": 1110,
     "id": "commen000000003e",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000003f"
   },
   {
@@ -1618,7 +1618,7 @@
       ]
     ],
     "id": "linkin0000000040",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000005c"
   },
   {
@@ -1635,7 +1635,7 @@
       ]
     ],
     "id": "linkin0000000041",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000005c"
   },
   {
@@ -1672,7 +1672,7 @@
     "x": 370,
     "y": 1320,
     "id": "change0000000042",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "switch0000000043"
@@ -1699,7 +1699,7 @@
     "x": 570,
     "y": 1320,
     "id": "switch0000000043",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000045"
@@ -1751,7 +1751,7 @@
     "x": 760,
     "y": 1440,
     "id": "change0000000044",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou0000000051"
@@ -1800,7 +1800,7 @@
     "x": 760,
     "y": 1280,
     "id": "change0000000045",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "delayx0000000046",
@@ -1827,7 +1827,7 @@
     "x": 920,
     "y": 1280,
     "id": "delayx0000000046",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "switch0000000047"
@@ -1853,7 +1853,7 @@
     "x": 1080,
     "y": 1280,
     "id": "switch0000000047",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000048"
@@ -1902,7 +1902,7 @@
     "x": 1260,
     "y": 1280,
     "id": "change0000000048",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "delayx0000000049",
@@ -1929,7 +1929,7 @@
     "x": 1420,
     "y": 1280,
     "id": "delayx0000000049",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "switch000000004a"
@@ -1955,7 +1955,7 @@
     "x": 1580,
     "y": 1280,
     "id": "switch000000004a",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change000000004b"
@@ -2004,7 +2004,7 @@
     "x": 760,
     "y": 1360,
     "id": "change000000004b",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "delayx000000004c",
@@ -2031,7 +2031,7 @@
     "x": 920,
     "y": 1360,
     "id": "delayx000000004c",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "switch000000004d"
@@ -2057,7 +2057,7 @@
     "x": 1080,
     "y": 1360,
     "id": "switch000000004d",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change000000004e"
@@ -2106,7 +2106,7 @@
     "x": 1260,
     "y": 1360,
     "id": "change000000004e",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "delayx000000004f",
@@ -2133,7 +2133,7 @@
     "x": 1420,
     "y": 1360,
     "id": "delayx000000004f",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "switch0000000050"
@@ -2159,7 +2159,7 @@
     "x": 1580,
     "y": 1360,
     "id": "switch0000000050",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000045"
@@ -2177,7 +2177,7 @@
     "x": 1760,
     "y": 1320,
     "id": "linkou0000000051",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000005c"
   },
   {
@@ -2197,7 +2197,7 @@
       ]
     ],
     "id": "linkin0000000052",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000005c"
   },
   {
@@ -2220,7 +2220,7 @@
     "x": 2080,
     "y": 1220,
     "id": "change0000000053",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "rpigpi0000000056"
@@ -2248,7 +2248,7 @@
     "x": 2080,
     "y": 1260,
     "id": "change0000000054",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "rpigpi0000000057"
@@ -2276,7 +2276,7 @@
     "x": 2080,
     "y": 1300,
     "id": "change0000000055",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "rpigpi0000000058"
@@ -2296,7 +2296,7 @@
     "x": 2290,
     "y": 1220,
     "id": "rpigpi0000000056",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx000000005c"
   },
@@ -2312,7 +2312,7 @@
     "x": 2290,
     "y": 1260,
     "id": "rpigpi0000000057",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx000000005c"
   },
@@ -2328,7 +2328,7 @@
     "x": 2290,
     "y": 1300,
     "id": "rpigpi0000000058",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx000000005c"
   },
@@ -2359,7 +2359,7 @@
     "x": 2080,
     "y": 1350,
     "id": "change0000000059",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou000000005a"
@@ -2377,7 +2377,7 @@
     "x": 2270,
     "y": 1350,
     "id": "linkou000000005a",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000005c"
   },
   {
@@ -2387,7 +2387,7 @@
     "x": 370,
     "y": 1460,
     "id": "commen000000005b",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000005c"
   },
   {
@@ -2404,7 +2404,7 @@
       ]
     ],
     "id": "linkin000000005d",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000006f"
   },
   {
@@ -2421,7 +2421,7 @@
       ]
     ],
     "id": "linkin000000005e",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000006f"
   },
   {
@@ -2438,7 +2438,7 @@
       ]
     ],
     "id": "linkin000000005f",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000006f"
   },
   {
@@ -2461,7 +2461,7 @@
     "x": 350,
     "y": 1600,
     "id": "change0000000060",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000062"
@@ -2489,7 +2489,7 @@
     "x": 350,
     "y": 1650,
     "id": "change0000000061",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000062"
@@ -2524,7 +2524,7 @@
     "x": 560,
     "y": 1650,
     "id": "change0000000062",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "change0000000063",
@@ -2560,7 +2560,7 @@
     "x": 770,
     "y": 1600,
     "id": "change0000000063",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "linkou0000000064"
@@ -2578,7 +2578,7 @@
     "x": 950,
     "y": 1600,
     "id": "linkou0000000064",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000006f"
   },
   {
@@ -2605,7 +2605,7 @@
     "x": 770,
     "y": 1670,
     "id": "switch0000000065",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "wspixx000000006d"
@@ -2636,7 +2636,7 @@
     "x": 970,
     "y": 1690,
     "id": "change0000000066",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "wspixx000000006d"
@@ -2658,7 +2658,7 @@
       ]
     ],
     "id": "linkin0000000067",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000006f"
   },
   {
@@ -2679,7 +2679,7 @@
     "x": 360,
     "y": 1790,
     "id": "switch0000000068",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "functi0000000069"
@@ -2700,7 +2700,7 @@
     "x": 580,
     "y": 1790,
     "id": "functi0000000069",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "wspixx000000006d"
@@ -2722,7 +2722,7 @@
       ]
     ],
     "id": "linkin000000006a",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000006f"
   },
   {
@@ -2743,7 +2743,7 @@
     "x": 360,
     "y": 1850,
     "id": "switch000000006b",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "functi000000006c"
@@ -2764,7 +2764,7 @@
     "x": 580,
     "y": 1850,
     "id": "functi000000006c",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "wspixx000000006d"
@@ -2780,7 +2780,7 @@
     "x": 1210,
     "y": 1750,
     "id": "wspixx000000006d",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx000000006f"
   },
@@ -2791,7 +2791,7 @@
     "x": 560,
     "y": 1930,
     "id": "commen000000006e",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "g": "groupx000000006f"
   },
   {
@@ -2802,7 +2802,7 @@
     "x": 1960,
     "y": 470,
     "id": "catchx0000000070",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [
       [
         "debugx0000000071"
@@ -2824,7 +2824,7 @@
     "x": 2170,
     "y": 470,
     "id": "debugx0000000071",
-    "z": "hwtestrig_tab000",
+    "z": "digilabtest_tab0",
     "wires": [],
     "g": "groupx0000000072"
   }

@@ -1,4 +1,4 @@
-# Node-RED hardware test rig for Raspberry Pi 5
+# DigiLab Test – Node-RED hardware test for Raspberry Pi 5
 
 A Node-RED flow that tests a small sensor and I/O board on a Raspberry Pi 5, built to be
 **read and learned from**. Almost everything is done with core Node-RED nodes
@@ -107,19 +107,19 @@ node-red-restart
 
 ### Import the flow
 
-*Menu → Import → select file* → [`flows/hw-test-rig.json`](flows/hw-test-rig.json) → **Deploy**.
+*Menu → Import → select file* → [`flows/digilab-test.json`](flows/digilab-test.json) → **Deploy**.
 
 The OLED config node uses address `3c` **without** `0x` – the oled node adds the prefix
 itself. Typing `0x3c` gives the wrong address.
 
 ---
 
-## 3. Using the rig
+## 3. Using the test
 
 After deploy the OLED shows:
 
 ```
- HW TEST RIG  Pi 5
+ DIGILAB TEST  Pi 5
 --------------------
 T 22.4C  H 47.9%
 P 1003.2hPa BME280
