@@ -1,0 +1,2831 @@
+[
+  {
+    "id": "hwtestrig_tab000",
+    "type": "tab",
+    "label": "HW Test Rig",
+    "disabled": false,
+    "info": "Raspberry Pi 5 hardware test bench: OLED, BME280, ADS1115 joystick, D-pad, traffic light, WS2812 ring.\nSee README.md in the repo for wiring and setup."
+  },
+  {
+    "id": "groupx0000000005",
+    "type": "group",
+    "z": "hwtestrig_tab000",
+    "name": "0 · Settings",
+    "info": "",
+    "style": {
+      "label": true,
+      "stroke": "#3f93cf",
+      "fill": "#3f93cf",
+      "fill-opacity": "0.12",
+      "color": "#000000"
+    },
+    "nodes": [
+      "inject0000000001",
+      "change0000000002",
+      "linkou0000000003",
+      "commen0000000004"
+    ],
+    "x": 50,
+    "y": 30,
+    "w": 650,
+    "h": 140
+  },
+  {
+    "id": "groupx0000000014",
+    "type": "group",
+    "z": "hwtestrig_tab000",
+    "name": "1 · OLED SSD1306 (I2C 0x3C)",
+    "info": "",
+    "style": {
+      "label": true,
+      "stroke": "#4fb6c4",
+      "fill": "#4fb6c4",
+      "fill-opacity": "0.12",
+      "color": "#000000"
+    },
+    "nodes": [
+      "linkin0000000007",
+      "rbexxx0000000008",
+      "string0000000009",
+      "linkin000000000a",
+      "clearx000000000b",
+      "delayx000000000c",
+      "change000000000d",
+      "change000000000e",
+      "linkou000000000f",
+      "linkin0000000010",
+      "change0000000011",
+      "invert0000000012",
+      "commen0000000013"
+    ],
+    "x": 1130,
+    "y": 30,
+    "w": 770,
+    "h": 370
+  },
+  {
+    "id": "groupx000000001e",
+    "type": "group",
+    "z": "hwtestrig_tab000",
+    "name": "2 · BME/BMP280 (I2C 0x76)",
+    "info": "",
+    "style": {
+      "label": true,
+      "stroke": "#e2574c",
+      "fill": "#e2574c",
+      "fill-opacity": "0.12",
+      "color": "#000000"
+    },
+    "nodes": [
+      "inject0000000015",
+      "bmexxx0000000016",
+      "switch0000000017",
+      "debugx0000000018",
+      "change0000000019",
+      "change000000001a",
+      "linkou000000001b",
+      "linkou000000001c",
+      "commen000000001d"
+    ],
+    "x": 50,
+    "y": 200,
+    "w": 1050,
+    "h": 260
+  },
+  {
+    "id": "groupx000000002d",
+    "type": "group",
+    "z": "hwtestrig_tab000",
+    "name": "3 · Joystick via ADS1115 (I2C 0x48)",
+    "info": "",
+    "style": {
+      "label": true,
+      "stroke": "#f3b54a",
+      "fill": "#f3b54a",
+      "fill-opacity": "0.12",
+      "color": "#000000"
+    },
+    "nodes": [
+      "inject000000001f",
+      "adsxic0000000020",
+      "change0000000021",
+      "switch0000000022",
+      "change0000000023",
+      "change0000000024",
+      "rbexxx0000000025",
+      "change0000000026",
+      "linkou0000000027",
+      "linkou0000000028",
+      "debugx0000000029",
+      "linkin000000002a",
+      "change000000002b",
+      "commen000000002c"
+    ],
+    "x": 50,
+    "y": 470,
+    "w": 1690,
+    "h": 350
+  },
+  {
+    "id": "groupx000000003f",
+    "type": "group",
+    "z": "hwtestrig_tab000",
+    "name": "4 · D-pad buttons (GPIO)",
+    "info": "",
+    "style": {
+      "label": true,
+      "stroke": "#7fb356",
+      "fill": "#7fb356",
+      "fill-opacity": "0.12",
+      "color": "#000000"
+    },
+    "nodes": [
+      "rpigpi000000002e",
+      "rpigpi000000002f",
+      "rpigpi0000000030",
+      "rpigpi0000000031",
+      "rpigpi0000000032",
+      "change0000000033",
+      "change0000000034",
+      "linkou0000000035",
+      "switch0000000036",
+      "debugx0000000037",
+      "switch0000000038",
+      "linkou0000000039",
+      "linkou000000003a",
+      "linkou000000003b",
+      "linkou000000003c",
+      "linkou000000003d",
+      "commen000000003e"
+    ],
+    "x": 70,
+    "y": 850,
+    "w": 1060,
+    "h": 300
+  },
+  {
+    "id": "groupx000000005c",
+    "type": "group",
+    "z": "hwtestrig_tab000",
+    "name": "5 · Traffic light (GPIO 24 / 23 / 18)",
+    "info": "",
+    "style": {
+      "label": true,
+      "stroke": "#d6a93a",
+      "fill": "#d6a93a",
+      "fill-opacity": "0.12",
+      "color": "#000000"
+    },
+    "nodes": [
+      "linkin0000000040",
+      "linkin0000000041",
+      "change0000000042",
+      "switch0000000043",
+      "change0000000044",
+      "change0000000045",
+      "delayx0000000046",
+      "switch0000000047",
+      "change0000000048",
+      "delayx0000000049",
+      "switch000000004a",
+      "change000000004b",
+      "delayx000000004c",
+      "switch000000004d",
+      "change000000004e",
+      "delayx000000004f",
+      "switch0000000050",
+      "linkou0000000051",
+      "linkin0000000052",
+      "change0000000053",
+      "change0000000054",
+      "change0000000055",
+      "rpigpi0000000056",
+      "rpigpi0000000057",
+      "rpigpi0000000058",
+      "change0000000059",
+      "linkou000000005a",
+      "commen000000005b"
+    ],
+    "x": 50,
+    "y": 1170,
+    "w": 2350,
+    "h": 330
+  },
+  {
+    "id": "groupx000000006f",
+    "type": "group",
+    "z": "hwtestrig_tab000",
+    "name": "6 · WS2812 ring (12 LEDs, SPI MOSI)",
+    "info": "",
+    "style": {
+      "label": true,
+      "stroke": "#e07ad3",
+      "fill": "#e07ad3",
+      "fill-opacity": "0.12",
+      "color": "#000000"
+    },
+    "nodes": [
+      "linkin000000005d",
+      "linkin000000005e",
+      "linkin000000005f",
+      "change0000000060",
+      "change0000000061",
+      "change0000000062",
+      "change0000000063",
+      "linkou0000000064",
+      "switch0000000065",
+      "change0000000066",
+      "linkin0000000067",
+      "switch0000000068",
+      "functi0000000069",
+      "linkin000000006a",
+      "switch000000006b",
+      "functi000000006c",
+      "wspixx000000006d",
+      "commen000000006e"
+    ],
+    "x": 50,
+    "y": 1550,
+    "w": 1270,
+    "h": 420
+  },
+  {
+    "id": "groupx0000000072",
+    "type": "group",
+    "z": "hwtestrig_tab000",
+    "name": "7 · Errors",
+    "info": "",
+    "style": {
+      "label": true,
+      "stroke": "#999999",
+      "fill": "#999999",
+      "fill-opacity": "0.12",
+      "color": "#000000"
+    },
+    "nodes": [
+      "catchx0000000070",
+      "debugx0000000071"
+    ],
+    "x": 1850,
+    "y": 420,
+    "w": 430,
+    "h": 90
+  },
+  {
+    "type": "inject",
+    "name": "on deploy",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": true,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "",
+    "payloadType": "date",
+    "x": 160,
+    "y": 80,
+    "id": "inject0000000001",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000002"
+      ]
+    ],
+    "g": "groupx0000000005"
+  },
+  {
+    "type": "change",
+    "name": "⚙ settings → flow context",
+    "rules": [
+      {
+        "t": "set",
+        "p": "ledBrightness",
+        "pt": "flow",
+        "to": "0.5",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "ringModes",
+        "pt": "flow",
+        "to": "[\"temperature\",\"compass\",\"rainbow\",\"lava\",\"pulse\",\"sparkle\",\"blink\",\"off\"]",
+        "tot": "json"
+      },
+      {
+        "t": "set",
+        "p": "ringIndex",
+        "pt": "flow",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "btnPressedLevel",
+        "pt": "flow",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "joyRange",
+        "pt": "flow",
+        "to": "1.65",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "joyDeadzone",
+        "pt": "flow",
+        "to": "8",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "joyInvertX",
+        "pt": "flow",
+        "to": "false",
+        "tot": "bool"
+      },
+      {
+        "t": "set",
+        "p": "joyInvertY",
+        "pt": "flow",
+        "to": "false",
+        "tot": "bool"
+      },
+      {
+        "t": "set",
+        "p": "calibrate",
+        "pt": "flow",
+        "to": "true",
+        "tot": "bool"
+      },
+      {
+        "t": "set",
+        "p": "trafficOn",
+        "pt": "flow",
+        "to": "false",
+        "tot": "bool"
+      },
+      {
+        "t": "set",
+        "p": "trafficRun",
+        "pt": "flow",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "oledInverted",
+        "pt": "flow",
+        "to": "false",
+        "tot": "bool"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 380,
+    "y": 80,
+    "id": "change0000000002",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou0000000003"
+      ]
+    ],
+    "g": "groupx0000000005"
+  },
+  {
+    "type": "link out",
+    "name": "→ startup",
+    "mode": "link",
+    "links": [
+      "linkin000000000a",
+      "linkin0000000040",
+      "linkin000000005f"
+    ],
+    "x": 590,
+    "y": 80,
+    "id": "linkou0000000003",
+    "z": "hwtestrig_tab000",
+    "g": "groupx0000000005"
+  },
+  {
+    "type": "comment",
+    "name": "Edit the settings node to tune the rig",
+    "info": "All tunable values are stored in **flow context** by one change node.\nEvery other node reads them with `$flowContext('name')` (JSONata) or `flow.get('name')` (function).\n\n| setting | meaning |\n|---|---|\n| ledBrightness | 0..1, used by the custom ring modes (temperature, compass) |\n| ringModes | order of the ring modes cycled with UP / DOWN |\n| btnPressedLevel | GPIO level when a button is pressed (0 = buttons to GND with pull-up) |\n| joyRange | volts from centre to end stop (1.65 for a 3.3 V joystick) |\n| joyDeadzone | % around centre treated as 0 |\n| joyInvertX / joyInvertY | flip an axis |\n| calibrate | true = take the next joystick reading as centre |\n\nOpen the *Context Data* sidebar → Flow to watch these values live.",
+    "x": 380,
+    "y": 130,
+    "id": "commen0000000004",
+    "z": "hwtestrig_tab000",
+    "g": "groupx0000000005"
+  },
+  {
+    "type": "oled-config",
+    "name": "SSD1306 128x64 @0x3C",
+    "width": "128",
+    "height": "64",
+    "address": "3c",
+    "id": "oledco0000000006"
+  },
+  {
+    "type": "link in",
+    "name": "oled row",
+    "links": [
+      "linkou000000000f",
+      "linkou000000001b",
+      "linkou0000000027",
+      "linkou0000000035",
+      "linkou000000005a",
+      "linkou0000000064"
+    ],
+    "x": 1240,
+    "y": 80,
+    "wires": [
+      [
+        "rbexxx0000000008"
+      ]
+    ],
+    "id": "linkin0000000007",
+    "z": "hwtestrig_tab000",
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "rbe",
+    "name": "only changed rows",
+    "func": "rbe",
+    "gap": "",
+    "start": "",
+    "inout": "out",
+    "septopics": true,
+    "property": "payload.text",
+    "topi": "topic",
+    "x": 1430,
+    "y": 80,
+    "id": "rbexxx0000000008",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "string0000000009"
+      ]
+    ],
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "String",
+    "name": "draw text row",
+    "display": "oledco0000000006",
+    "x": 1620,
+    "y": 80,
+    "id": "string0000000009",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "link in",
+    "name": "startup",
+    "links": [
+      "linkou0000000003"
+    ],
+    "x": 1240,
+    "y": 160,
+    "wires": [
+      [
+        "clearx000000000b",
+        "delayx000000000c"
+      ]
+    ],
+    "id": "linkin000000000a",
+    "z": "hwtestrig_tab000",
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "Clear",
+    "name": "clear display",
+    "display": "oledco0000000006",
+    "x": 1440,
+    "y": 140,
+    "id": "clearx000000000b",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "delay",
+    "name": "wait 0.3 s",
+    "pauseType": "delay",
+    "timeout": "0.3",
+    "timeoutUnits": "seconds",
+    "rate": "1",
+    "nbRateUnits": "1",
+    "rateUnits": "second",
+    "randomFirst": "1",
+    "randomLast": "5",
+    "randomUnits": "seconds",
+    "drop": false,
+    "allowrate": false,
+    "outputs": 1,
+    "x": 1430,
+    "y": 200,
+    "id": "delayx000000000c",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change000000000d",
+        "change000000000e"
+      ]
+    ],
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "change",
+    "name": "title",
+    "rules": [
+      {
+        "t": "set",
+        "p": "topic",
+        "pt": "msg",
+        "to": "row0",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "{\"x\": 1, \"y\": 1, \"text\": $pad(\" HW TEST RIG  Pi 5\", 20)}",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 1620,
+    "y": 180,
+    "id": "change000000000d",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou000000000f"
+      ]
+    ],
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "change",
+    "name": "separator",
+    "rules": [
+      {
+        "t": "set",
+        "p": "topic",
+        "pt": "msg",
+        "to": "row1",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "{\"x\": 1, \"y\": 9, \"text\": $pad(\"--------------------\", 20)}",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 1620,
+    "y": 220,
+    "id": "change000000000e",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou000000000f"
+      ]
+    ],
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "link out",
+    "name": "→ oled row",
+    "mode": "link",
+    "links": [
+      "linkin0000000007"
+    ],
+    "x": 1790,
+    "y": 200,
+    "id": "linkou000000000f",
+    "z": "hwtestrig_tab000",
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "link in",
+    "name": "oled invert toggle",
+    "links": [
+      "linkou000000003c"
+    ],
+    "x": 1240,
+    "y": 300,
+    "wires": [
+      [
+        "change0000000011"
+      ]
+    ],
+    "id": "linkin0000000010",
+    "z": "hwtestrig_tab000",
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "change",
+    "name": "toggle invert",
+    "rules": [
+      {
+        "t": "set",
+        "p": "oledInverted",
+        "pt": "flow",
+        "to": "$not($flowContext(\"oledInverted\"))",
+        "tot": "jsonata"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "oledInverted",
+        "tot": "flow"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 1440,
+    "y": 300,
+    "id": "change0000000011",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "invert0000000012"
+      ]
+    ],
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "Invertion",
+    "name": "invert display",
+    "display": "oledco0000000006",
+    "x": 1630,
+    "y": 300,
+    "id": "invert0000000012",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "comment",
+    "name": "How the OLED is driven",
+    "info": "Every group that wants to show something builds a message\n`{ x, y, text }` and sends it here through a **link** node.\n\n- **filter (rbe)** drops a row if its text did not change (per `msg.topic` = row number).\n  This keeps the I2C bus quiet.\n- **String** draws the text. The 5x7 font also draws the *off* pixels, so text padded\n  to 20 characters overwrites the old row without clearing → no flicker.\n\nRow map (y = row × 8 + 1):\n\n| row | content |\n|---|---|\n| 0 | title |\n| 1 | separator |\n| 2 | temperature / humidity |\n| 3 | pressure / sensor model |\n| 4 | joystick X / Y |\n| 5 | last button |\n| 6 | traffic light |\n| 7 | ring mode |",
+    "x": 1440,
+    "y": 360,
+    "id": "commen0000000013",
+    "z": "hwtestrig_tab000",
+    "g": "groupx0000000014"
+  },
+  {
+    "type": "inject",
+    "name": "every 2 s",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "2",
+    "crontab": "",
+    "once": true,
+    "onceDelay": 1,
+    "topic": "env",
+    "payload": "",
+    "payloadType": "date",
+    "x": 160,
+    "y": 300,
+    "id": "inject0000000015",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "bmexxx0000000016"
+      ]
+    ],
+    "g": "groupx000000001e"
+  },
+  {
+    "type": "Bme280",
+    "name": "BME/BMP280 @0x76",
+    "bus": "1",
+    "address": "0x76",
+    "topic": "env",
+    "extra": false,
+    "preasure": "1013.25",
+    "x": 360,
+    "y": 300,
+    "id": "bmexxx0000000016",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "switch0000000017",
+        "debugx0000000018"
+      ]
+    ],
+    "g": "groupx000000001e"
+  },
+  {
+    "type": "switch",
+    "name": "valid reading?",
+    "property": "payload.temperature_C",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "nnull"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 1,
+    "x": 570,
+    "y": 300,
+    "id": "switch0000000017",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000019",
+        "change000000001a",
+        "linkou000000001c"
+      ]
+    ],
+    "g": "groupx000000001e"
+  },
+  {
+    "type": "debug",
+    "name": "BME raw",
+    "active": false,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 570,
+    "y": 250,
+    "id": "debugx0000000018",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx000000001e"
+  },
+  {
+    "type": "change",
+    "name": "row 2: temp + humidity",
+    "rules": [
+      {
+        "t": "set",
+        "p": "topic",
+        "pt": "msg",
+        "to": "row2",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "{\"x\": 1, \"y\": 17, \"text\": $pad(\"T \" & $formatNumber(payload.temperature_C, \"0.0\") & \"C  H \" & ($exists(payload.humidity) ? $formatNumber(payload.humidity, \"0.0\") & \"%\" : \"n/a\"), 20)}",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 800,
+    "y": 280,
+    "id": "change0000000019",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou000000001b"
+      ]
+    ],
+    "g": "groupx000000001e"
+  },
+  {
+    "type": "change",
+    "name": "row 3: pressure + model",
+    "rules": [
+      {
+        "t": "set",
+        "p": "topic",
+        "pt": "msg",
+        "to": "row3",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "{\"x\": 1, \"y\": 25, \"text\": $pad(\"P \" & $formatNumber(payload.pressure_hPa, \"0.0\") & \"hPa \" & payload.model, 20)}",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 800,
+    "y": 320,
+    "id": "change000000001a",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou000000001b"
+      ]
+    ],
+    "g": "groupx000000001e"
+  },
+  {
+    "type": "link out",
+    "name": "→ oled row",
+    "mode": "link",
+    "links": [
+      "linkin0000000007"
+    ],
+    "x": 990,
+    "y": 300,
+    "id": "linkou000000001b",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000001e"
+  },
+  {
+    "type": "link out",
+    "name": "→ ring temperature",
+    "mode": "link",
+    "links": [
+      "linkin0000000067"
+    ],
+    "x": 800,
+    "y": 370,
+    "id": "linkou000000001c",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000001e"
+  },
+  {
+    "type": "comment",
+    "name": "BME280 vs BMP280",
+    "info": "The node detects the chip itself and adds `payload.model`.\nA BMP280 has no humidity, so the row shows *n/a*.\nEnable the debug node to see the raw object.",
+    "x": 360,
+    "y": 420,
+    "id": "commen000000001d",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000001e"
+  },
+  {
+    "type": "inject",
+    "name": "every 100 ms",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "topic",
+        "vt": "str"
+      }
+    ],
+    "repeat": "0.1",
+    "crontab": "",
+    "once": true,
+    "onceDelay": 1,
+    "topic": "adc",
+    "payload": "",
+    "payloadType": "date",
+    "x": 160,
+    "y": 560,
+    "id": "inject000000001f",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "adsxic0000000020"
+      ]
+    ],
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "ads1x15_i2c",
+    "property": "payload",
+    "name": "ADS1115 @0x48 A0+A1",
+    "i2c_device_number": 1,
+    "chip": "0x01",
+    "i2c_address": "0x48",
+    "inputsForChannel": "singleEnded",
+    "singleEndedChannel0": true,
+    "singleEndedChannel1": true,
+    "singleEndedChannel2": false,
+    "singleEndedChannel3": false,
+    "differentialChannel0_1": false,
+    "differentialChannel0_3": false,
+    "differentialChannel1_3": false,
+    "differentialChannel2_3": false,
+    "samplesPerSecond0": "920",
+    "samplesPerSecond1": "860",
+    "progGainAmp": "4096",
+    "x": 370,
+    "y": 560,
+    "id": "adsxic0000000020",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000021"
+      ]
+    ],
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "change",
+    "name": "pick volts (A1 = X, A0 = Y)",
+    "rules": [
+      {
+        "t": "set",
+        "p": "vx",
+        "pt": "msg",
+        "to": "payload.*.*.*.singleEnded.channel_1.Volts",
+        "tot": "jsonata"
+      },
+      {
+        "t": "set",
+        "p": "vy",
+        "pt": "msg",
+        "to": "payload.*.*.*.singleEnded.channel_0.Volts",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 640,
+    "y": 560,
+    "id": "change0000000021",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "switch0000000022"
+      ]
+    ],
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "switch",
+    "name": "calibrate?",
+    "property": "calibrate",
+    "propertyType": "flow",
+    "rules": [
+      {
+        "t": "true"
+      },
+      {
+        "t": "else"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 2,
+    "x": 850,
+    "y": 560,
+    "id": "switch0000000022",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000023"
+      ],
+      [
+        "change0000000024"
+      ]
+    ],
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "change",
+    "name": "store centre",
+    "rules": [
+      {
+        "t": "set",
+        "p": "joyCx",
+        "pt": "flow",
+        "to": "vx",
+        "tot": "msg"
+      },
+      {
+        "t": "set",
+        "p": "joyCy",
+        "pt": "flow",
+        "to": "vy",
+        "tot": "msg"
+      },
+      {
+        "t": "set",
+        "p": "calibrate",
+        "pt": "flow",
+        "to": "false",
+        "tot": "bool"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 1040,
+    "y": 520,
+    "id": "change0000000023",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "change",
+    "name": "volts → -100..+100",
+    "rules": [
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "{\"x\": (\n  $n := $round(($.vx - $flowContext(\"joyCx\")) / $flowContext(\"joyRange\") * 100);\n  $n := $n > 100 ? 100 : ($n < -100 ? -100 : $n);\n  $n := $abs($n) < $flowContext(\"joyDeadzone\") ? 0 : $n;\n  $flowContext(\"joyInvertX\") ? -$n : $n\n), \"y\": (\n  $n := $round(($.vy - $flowContext(\"joyCy\")) / $flowContext(\"joyRange\") * 100);\n  $n := $n > 100 ? 100 : ($n < -100 ? -100 : $n);\n  $n := $abs($n) < $flowContext(\"joyDeadzone\") ? 0 : $n;\n  $flowContext(\"joyInvertY\") ? -$n : $n\n)}",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 1060,
+    "y": 600,
+    "id": "change0000000024",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "rbexxx0000000025"
+      ]
+    ],
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "rbe",
+    "name": "only on change",
+    "func": "rbe",
+    "gap": "",
+    "start": "",
+    "inout": "out",
+    "septopics": true,
+    "property": "payload",
+    "topi": "topic",
+    "x": 1250,
+    "y": 600,
+    "id": "rbexxx0000000025",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000026",
+        "linkou0000000028",
+        "debugx0000000029"
+      ]
+    ],
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "change",
+    "name": "row 4: joystick",
+    "rules": [
+      {
+        "t": "set",
+        "p": "topic",
+        "pt": "msg",
+        "to": "row4",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "{\"x\": 1, \"y\": 33, \"text\": $pad(\"JOY X\" & $formatNumber(payload.x, \"+000;-000\") & \" Y\" & $formatNumber(payload.y, \"+000;-000\"), 20)}",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 1440,
+    "y": 560,
+    "id": "change0000000026",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou0000000027"
+      ]
+    ],
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "link out",
+    "name": "→ oled row",
+    "mode": "link",
+    "links": [
+      "linkin0000000007"
+    ],
+    "x": 1630,
+    "y": 560,
+    "id": "linkou0000000027",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "link out",
+    "name": "→ ring compass",
+    "mode": "link",
+    "links": [
+      "linkin000000006a"
+    ],
+    "x": 1440,
+    "y": 640,
+    "id": "linkou0000000028",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "debug",
+    "name": "joystick x/y",
+    "active": false,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 1440,
+    "y": 600,
+    "id": "debugx0000000029",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "link in",
+    "name": "joystick calibrate",
+    "links": [
+      "linkou000000003d"
+    ],
+    "x": 400,
+    "y": 720,
+    "wires": [
+      [
+        "change000000002b"
+      ]
+    ],
+    "id": "linkin000000002a",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "change",
+    "name": "flag: calibrate",
+    "rules": [
+      {
+        "t": "set",
+        "p": "calibrate",
+        "pt": "flow",
+        "to": "true",
+        "tot": "bool"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 600,
+    "y": 720,
+    "id": "change000000002b",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "comment",
+    "name": "How the joystick is read",
+    "info": "1. **inject** polls the ADC 10× per second.\n2. **ads1x15** returns a deep object; the **change** node pulls out the two voltages with a JSONata wildcard.\n3. **switch** on `flow.calibrate`: the first reading after deploy (or after pressing CENTER) is stored as the centre.\n4. A JSONata expression maps volts to -100..+100 with clamp, dead zone and optional inversion.\n5. **filter** only lets new positions through.",
+    "x": 400,
+    "y": 780,
+    "id": "commen000000002c",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000002d"
+  },
+  {
+    "type": "rpi-gpio in",
+    "name": "UP SW4 · GPIO12",
+    "pin": "12",
+    "intype": "up",
+    "debounce": "25",
+    "read": false,
+    "bcm": true,
+    "x": 180,
+    "y": 900,
+    "id": "rpigpi000000002e",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000033"
+      ]
+    ],
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "rpi-gpio in",
+    "name": "RIGHT SW5 · GPIO25",
+    "pin": "25",
+    "intype": "up",
+    "debounce": "25",
+    "read": false,
+    "bcm": true,
+    "x": 180,
+    "y": 945,
+    "id": "rpigpi000000002f",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000033"
+      ]
+    ],
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "rpi-gpio in",
+    "name": "LEFT SW2 · GPIO20",
+    "pin": "20",
+    "intype": "up",
+    "debounce": "25",
+    "read": false,
+    "bcm": true,
+    "x": 180,
+    "y": 990,
+    "id": "rpigpi0000000030",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000033"
+      ]
+    ],
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "rpi-gpio in",
+    "name": "CENTER SW3 · GPIO16",
+    "pin": "16",
+    "intype": "up",
+    "debounce": "25",
+    "read": false,
+    "bcm": true,
+    "x": 180,
+    "y": 1035,
+    "id": "rpigpi0000000031",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000033"
+      ]
+    ],
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "rpi-gpio in",
+    "name": "DOWN SW1 · GPIO21",
+    "pin": "21",
+    "intype": "up",
+    "debounce": "25",
+    "read": false,
+    "bcm": true,
+    "x": 180,
+    "y": 1080,
+    "id": "rpigpi0000000032",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000033"
+      ]
+    ],
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "change",
+    "name": "name the button",
+    "rules": [
+      {
+        "t": "set",
+        "p": "button",
+        "pt": "msg",
+        "to": "$lookup({\"12\":\"up\",\"25\":\"right\",\"20\":\"left\",\"16\":\"center\",\"21\":\"down\"}, $substringAfter(topic, \"/\"))",
+        "tot": "jsonata"
+      },
+      {
+        "t": "set",
+        "p": "pressed",
+        "pt": "msg",
+        "to": "payload = $flowContext(\"btnPressedLevel\")",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 430,
+    "y": 990,
+    "id": "change0000000033",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000034",
+        "switch0000000036",
+        "debugx0000000037"
+      ]
+    ],
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "change",
+    "name": "row 5: last button",
+    "rules": [
+      {
+        "t": "set",
+        "p": "topic",
+        "pt": "msg",
+        "to": "row5",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "{\"x\": 1, \"y\": 41, \"text\": $pad(\"BTN \" & $uppercase(button) & (pressed ? \" pressed\" : \" released\"), 20)}",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 660,
+    "y": 940,
+    "id": "change0000000034",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou0000000035"
+      ]
+    ],
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "link out",
+    "name": "→ oled row",
+    "mode": "link",
+    "links": [
+      "linkin0000000007"
+    ],
+    "x": 850,
+    "y": 940,
+    "id": "linkou0000000035",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "switch",
+    "name": "pressed?",
+    "property": "pressed",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "true"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 1,
+    "x": 640,
+    "y": 1000,
+    "id": "switch0000000036",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "switch0000000038"
+      ]
+    ],
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "debug",
+    "name": "buttons",
+    "active": false,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "true",
+    "targetType": "full",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 640,
+    "y": 1050,
+    "id": "debugx0000000037",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "switch",
+    "name": "which button?",
+    "property": "button",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "eq",
+        "v": "up",
+        "vt": "str"
+      },
+      {
+        "t": "eq",
+        "v": "down",
+        "vt": "str"
+      },
+      {
+        "t": "eq",
+        "v": "left",
+        "vt": "str"
+      },
+      {
+        "t": "eq",
+        "v": "right",
+        "vt": "str"
+      },
+      {
+        "t": "eq",
+        "v": "center",
+        "vt": "str"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 5,
+    "x": 830,
+    "y": 1020,
+    "id": "switch0000000038",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou0000000039"
+      ],
+      [
+        "linkou000000003a"
+      ],
+      [
+        "linkou000000003b"
+      ],
+      [
+        "linkou000000003c"
+      ],
+      [
+        "linkou000000003d"
+      ]
+    ],
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "link out",
+    "name": "→ ring next",
+    "mode": "link",
+    "links": [
+      "linkin000000005d"
+    ],
+    "x": 1020,
+    "y": 960,
+    "id": "linkou0000000039",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "link out",
+    "name": "→ ring previous",
+    "mode": "link",
+    "links": [
+      "linkin000000005e"
+    ],
+    "x": 1020,
+    "y": 990,
+    "id": "linkou000000003a",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "link out",
+    "name": "→ traffic toggle",
+    "mode": "link",
+    "links": [
+      "linkin0000000041"
+    ],
+    "x": 1020,
+    "y": 1020,
+    "id": "linkou000000003b",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "link out",
+    "name": "→ oled invert",
+    "mode": "link",
+    "links": [
+      "linkin0000000010"
+    ],
+    "x": 1020,
+    "y": 1050,
+    "id": "linkou000000003c",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "link out",
+    "name": "→ joystick calibrate",
+    "mode": "link",
+    "links": [
+      "linkin000000002a"
+    ],
+    "x": 1020,
+    "y": 1080,
+    "id": "linkou000000003d",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "comment",
+    "name": "What the buttons do",
+    "info": "| button | action |\n|---|---|\n| UP / DOWN | next / previous ring mode |\n| LEFT | start / stop the traffic light |\n| RIGHT | invert the OLED |\n| CENTER | re-centre the joystick |\n\nThe GPIO nodes use the internal pull-up, so a pressed button reads **0**\n(change `btnPressedLevel` in Settings if yours are wired to 3.3 V).\nOne change node names all five buttons with a JSONata `$lookup` on the pin number.",
+    "x": 430,
+    "y": 1110,
+    "id": "commen000000003e",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000003f"
+  },
+  {
+    "type": "link in",
+    "name": "startup",
+    "links": [
+      "linkou0000000003"
+    ],
+    "x": 160,
+    "y": 1280,
+    "wires": [
+      [
+        "change0000000042"
+      ]
+    ],
+    "id": "linkin0000000040",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "link in",
+    "name": "traffic toggle",
+    "links": [
+      "linkou000000003b"
+    ],
+    "x": 160,
+    "y": 1320,
+    "wires": [
+      [
+        "change0000000042"
+      ]
+    ],
+    "id": "linkin0000000041",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "change",
+    "name": "toggle + new run id",
+    "rules": [
+      {
+        "t": "set",
+        "p": "trafficOn",
+        "pt": "flow",
+        "to": "$not($flowContext(\"trafficOn\"))",
+        "tot": "jsonata"
+      },
+      {
+        "t": "set",
+        "p": "trafficRun",
+        "pt": "flow",
+        "to": "$flowContext(\"trafficRun\") + 1",
+        "tot": "jsonata"
+      },
+      {
+        "t": "set",
+        "p": "run",
+        "pt": "msg",
+        "to": "trafficRun",
+        "tot": "flow"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 370,
+    "y": 1320,
+    "id": "change0000000042",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "switch0000000043"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "switch",
+    "name": "on or off?",
+    "property": "trafficOn",
+    "propertyType": "flow",
+    "rules": [
+      {
+        "t": "true"
+      },
+      {
+        "t": "else"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 2,
+    "x": 570,
+    "y": 1320,
+    "id": "switch0000000043",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000045"
+      ],
+      [
+        "change0000000044"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "change",
+    "name": "off",
+    "rules": [
+      {
+        "t": "set",
+        "p": "state",
+        "pt": "msg",
+        "to": "off",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "r",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "y",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "g",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 760,
+    "y": 1440,
+    "id": "change0000000044",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou0000000051"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "change",
+    "name": "red",
+    "rules": [
+      {
+        "t": "set",
+        "p": "state",
+        "pt": "msg",
+        "to": "red",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "r",
+        "pt": "msg",
+        "to": "1",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "y",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "g",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 760,
+    "y": 1280,
+    "id": "change0000000045",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "delayx0000000046",
+        "linkou0000000051"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "delay",
+    "name": "4 s",
+    "pauseType": "delay",
+    "timeout": "4",
+    "timeoutUnits": "seconds",
+    "rate": "1",
+    "nbRateUnits": "1",
+    "rateUnits": "second",
+    "randomFirst": "1",
+    "randomLast": "5",
+    "randomUnits": "seconds",
+    "drop": false,
+    "allowrate": false,
+    "outputs": 1,
+    "x": 920,
+    "y": 1280,
+    "id": "delayx0000000046",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "switch0000000047"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "switch",
+    "name": "still running?",
+    "property": "run",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "eq",
+        "v": "trafficRun",
+        "vt": "flow"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 1,
+    "x": 1080,
+    "y": 1280,
+    "id": "switch0000000047",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000048"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "change",
+    "name": "red + yellow",
+    "rules": [
+      {
+        "t": "set",
+        "p": "state",
+        "pt": "msg",
+        "to": "red + yellow",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "r",
+        "pt": "msg",
+        "to": "1",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "y",
+        "pt": "msg",
+        "to": "1",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "g",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 1260,
+    "y": 1280,
+    "id": "change0000000048",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "delayx0000000049",
+        "linkou0000000051"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "delay",
+    "name": "1 s",
+    "pauseType": "delay",
+    "timeout": "1",
+    "timeoutUnits": "seconds",
+    "rate": "1",
+    "nbRateUnits": "1",
+    "rateUnits": "second",
+    "randomFirst": "1",
+    "randomLast": "5",
+    "randomUnits": "seconds",
+    "drop": false,
+    "allowrate": false,
+    "outputs": 1,
+    "x": 1420,
+    "y": 1280,
+    "id": "delayx0000000049",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "switch000000004a"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "switch",
+    "name": "still running?",
+    "property": "run",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "eq",
+        "v": "trafficRun",
+        "vt": "flow"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 1,
+    "x": 1580,
+    "y": 1280,
+    "id": "switch000000004a",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change000000004b"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "change",
+    "name": "green",
+    "rules": [
+      {
+        "t": "set",
+        "p": "state",
+        "pt": "msg",
+        "to": "green",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "r",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "y",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "g",
+        "pt": "msg",
+        "to": "1",
+        "tot": "num"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 760,
+    "y": 1360,
+    "id": "change000000004b",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "delayx000000004c",
+        "linkou0000000051"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "delay",
+    "name": "4 s",
+    "pauseType": "delay",
+    "timeout": "4",
+    "timeoutUnits": "seconds",
+    "rate": "1",
+    "nbRateUnits": "1",
+    "rateUnits": "second",
+    "randomFirst": "1",
+    "randomLast": "5",
+    "randomUnits": "seconds",
+    "drop": false,
+    "allowrate": false,
+    "outputs": 1,
+    "x": 920,
+    "y": 1360,
+    "id": "delayx000000004c",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "switch000000004d"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "switch",
+    "name": "still running?",
+    "property": "run",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "eq",
+        "v": "trafficRun",
+        "vt": "flow"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 1,
+    "x": 1080,
+    "y": 1360,
+    "id": "switch000000004d",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change000000004e"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "change",
+    "name": "yellow",
+    "rules": [
+      {
+        "t": "set",
+        "p": "state",
+        "pt": "msg",
+        "to": "yellow",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "r",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "y",
+        "pt": "msg",
+        "to": "1",
+        "tot": "num"
+      },
+      {
+        "t": "set",
+        "p": "g",
+        "pt": "msg",
+        "to": "0",
+        "tot": "num"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 1260,
+    "y": 1360,
+    "id": "change000000004e",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "delayx000000004f",
+        "linkou0000000051"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "delay",
+    "name": "1.5 s",
+    "pauseType": "delay",
+    "timeout": "1.5",
+    "timeoutUnits": "seconds",
+    "rate": "1",
+    "nbRateUnits": "1",
+    "rateUnits": "second",
+    "randomFirst": "1",
+    "randomLast": "5",
+    "randomUnits": "seconds",
+    "drop": false,
+    "allowrate": false,
+    "outputs": 1,
+    "x": 1420,
+    "y": 1360,
+    "id": "delayx000000004f",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "switch0000000050"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "switch",
+    "name": "still running?",
+    "property": "run",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "eq",
+        "v": "trafficRun",
+        "vt": "flow"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 1,
+    "x": 1580,
+    "y": 1360,
+    "id": "switch0000000050",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000045"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "link out",
+    "name": "→ traffic lamps",
+    "mode": "link",
+    "links": [
+      "linkin0000000052"
+    ],
+    "x": 1760,
+    "y": 1320,
+    "id": "linkou0000000051",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "link in",
+    "name": "traffic lamps",
+    "links": [
+      "linkou0000000051"
+    ],
+    "x": 1900,
+    "y": 1260,
+    "wires": [
+      [
+        "change0000000053",
+        "change0000000054",
+        "change0000000055",
+        "change0000000059"
+      ]
+    ],
+    "id": "linkin0000000052",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "change",
+    "name": "green → payload",
+    "rules": [
+      {
+        "t": "move",
+        "p": "g",
+        "pt": "msg",
+        "to": "payload",
+        "tot": "msg"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 2080,
+    "y": 1220,
+    "id": "change0000000053",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "rpigpi0000000056"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "change",
+    "name": "yellow → payload",
+    "rules": [
+      {
+        "t": "move",
+        "p": "y",
+        "pt": "msg",
+        "to": "payload",
+        "tot": "msg"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 2080,
+    "y": 1260,
+    "id": "change0000000054",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "rpigpi0000000057"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "change",
+    "name": "red → payload",
+    "rules": [
+      {
+        "t": "move",
+        "p": "r",
+        "pt": "msg",
+        "to": "payload",
+        "tot": "msg"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 2080,
+    "y": 1300,
+    "id": "change0000000055",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "rpigpi0000000058"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "rpi-gpio out",
+    "name": "D2 green · GPIO24",
+    "pin": "24",
+    "set": true,
+    "level": "0",
+    "freq": "",
+    "out": "out",
+    "bcm": true,
+    "x": 2290,
+    "y": 1220,
+    "id": "rpigpi0000000056",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "rpi-gpio out",
+    "name": "D3 yellow · GPIO23",
+    "pin": "23",
+    "set": true,
+    "level": "0",
+    "freq": "",
+    "out": "out",
+    "bcm": true,
+    "x": 2290,
+    "y": 1260,
+    "id": "rpigpi0000000057",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "rpi-gpio out",
+    "name": "D4 red · GPIO18",
+    "pin": "18",
+    "set": true,
+    "level": "0",
+    "freq": "",
+    "out": "out",
+    "bcm": true,
+    "x": 2290,
+    "y": 1300,
+    "id": "rpigpi0000000058",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "change",
+    "name": "row 6: light state",
+    "rules": [
+      {
+        "t": "set",
+        "p": "topic",
+        "pt": "msg",
+        "to": "row6",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "{\"x\": 1, \"y\": 49, \"text\": $pad(\"LIGHT \" & $uppercase(state), 20)}",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 2080,
+    "y": 1350,
+    "id": "change0000000059",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou000000005a"
+      ]
+    ],
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "link out",
+    "name": "→ oled row",
+    "mode": "link",
+    "links": [
+      "linkin0000000007"
+    ],
+    "x": 2270,
+    "y": 1350,
+    "id": "linkou000000005a",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "comment",
+    "name": "A state machine without code",
+    "info": "Each **change** node is one state (sets `msg.r / y / g` and `msg.state`),\neach **delay** node is how long that state lasts. The last one loops back to red.\n\nEuropean sequence: red → red + yellow → green → yellow → red.\n\n**Stopping a loop:** every start creates a new `flow.trafficRun` id and the message carries it as `msg.run`.\nAfter each delay a **switch** checks `msg.run == flow.trafficRun`. When you press LEFT the id changes,\nso the old message is dropped at the next check — no double loops even if you press fast.",
+    "x": 370,
+    "y": 1460,
+    "id": "commen000000005b",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000005c"
+  },
+  {
+    "type": "link in",
+    "name": "ring next",
+    "links": [
+      "linkou0000000039"
+    ],
+    "x": 160,
+    "y": 1600,
+    "wires": [
+      [
+        "change0000000060"
+      ]
+    ],
+    "id": "linkin000000005d",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "link in",
+    "name": "ring previous",
+    "links": [
+      "linkou000000003a"
+    ],
+    "x": 160,
+    "y": 1650,
+    "wires": [
+      [
+        "change0000000061"
+      ]
+    ],
+    "id": "linkin000000005e",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "link in",
+    "name": "startup",
+    "links": [
+      "linkou0000000003"
+    ],
+    "x": 160,
+    "y": 1700,
+    "wires": [
+      [
+        "change0000000062"
+      ]
+    ],
+    "id": "linkin000000005f",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "change",
+    "name": "index + 1",
+    "rules": [
+      {
+        "t": "set",
+        "p": "ringIndex",
+        "pt": "flow",
+        "to": "($flowContext(\"ringIndex\") + 1) % $count($flowContext(\"ringModes\"))",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 350,
+    "y": 1600,
+    "id": "change0000000060",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000062"
+      ]
+    ],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "change",
+    "name": "index - 1",
+    "rules": [
+      {
+        "t": "set",
+        "p": "ringIndex",
+        "pt": "flow",
+        "to": "($flowContext(\"ringIndex\") + $count($flowContext(\"ringModes\")) - 1) % $count($flowContext(\"ringModes\"))",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 350,
+    "y": 1650,
+    "id": "change0000000061",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000062"
+      ]
+    ],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "change",
+    "name": "apply mode",
+    "rules": [
+      {
+        "t": "set",
+        "p": "ringMode",
+        "pt": "flow",
+        "to": "$flowContext(\"ringModes\")[$flowContext(\"ringIndex\")]",
+        "tot": "jsonata"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "ringMode",
+        "tot": "flow"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 560,
+    "y": 1650,
+    "id": "change0000000062",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "change0000000063",
+        "switch0000000065"
+      ]
+    ],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "change",
+    "name": "row 7: ring mode",
+    "rules": [
+      {
+        "t": "set",
+        "p": "topic",
+        "pt": "msg",
+        "to": "row7",
+        "tot": "str"
+      },
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "{\"x\": 1, \"y\": 57, \"text\": $pad(\"RING \" & payload, 20)}",
+        "tot": "jsonata"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 770,
+    "y": 1600,
+    "id": "change0000000063",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "linkou0000000064"
+      ]
+    ],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "link out",
+    "name": "→ oled row",
+    "mode": "link",
+    "links": [
+      "linkin0000000007"
+    ],
+    "x": 950,
+    "y": 1600,
+    "id": "linkou0000000064",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "switch",
+    "name": "built-in or custom?",
+    "property": "payload",
+    "propertyType": "msg",
+    "rules": [
+      {
+        "t": "regex",
+        "v": "^(rainbow|lava|pulse|sparkle|blink)$",
+        "vt": "str",
+        "case": false
+      },
+      {
+        "t": "eq",
+        "v": "off",
+        "vt": "str"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 2,
+    "x": 770,
+    "y": 1670,
+    "id": "switch0000000065",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "wspixx000000006d"
+      ],
+      [
+        "change0000000066"
+      ]
+    ],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "change",
+    "name": "off = \"black\"",
+    "rules": [
+      {
+        "t": "set",
+        "p": "payload",
+        "pt": "msg",
+        "to": "black",
+        "tot": "str"
+      }
+    ],
+    "action": "",
+    "property": "",
+    "from": "",
+    "to": "",
+    "reg": false,
+    "x": 970,
+    "y": 1690,
+    "id": "change0000000066",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "wspixx000000006d"
+      ]
+    ],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "link in",
+    "name": "ring temperature",
+    "links": [
+      "linkou000000001c"
+    ],
+    "x": 160,
+    "y": 1790,
+    "wires": [
+      [
+        "switch0000000068"
+      ]
+    ],
+    "id": "linkin0000000067",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "switch",
+    "name": "mode = temperature?",
+    "property": "ringMode",
+    "propertyType": "flow",
+    "rules": [
+      {
+        "t": "eq",
+        "v": "temperature",
+        "vt": "str"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 1,
+    "x": 360,
+    "y": 1790,
+    "id": "switch0000000068",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "functi0000000069"
+      ]
+    ],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "function",
+    "name": "temperature gauge",
+    "func": "// Show the temperature as a bar of lit LEDs: 15 °C = 0 LEDs, 30 °C = all 12.\n// Colour goes from blue (cold) to red (warm). Brightness comes from the Settings group.\nconst N = 12;\nconst MIN = 15, MAX = 30;\nconst bright = flow.get('ledBrightness');\n\nconst t = msg.payload.temperature_C;\nconst lit = Math.round((t - MIN) / (MAX - MIN) * N);   // how many LEDs to switch on\n\nconst leds = [];\nfor (let i = 0; i < N; i++) {\n    if (i < lit) {\n        const warm = i / (N - 1);                        // 0 = first LED, 1 = last LED\n        leds.push([255 * warm, 0, 255 * (1 - warm)].map(v => Math.round(v * bright)));\n    } else {\n        leds.push([0, 0, 0]);\n    }\n}\nmsg.payload = leds;   // ws2812-pi5 wants an array of [r, g, b], one per LED\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 580,
+    "y": 1790,
+    "id": "functi0000000069",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "wspixx000000006d"
+      ]
+    ],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "link in",
+    "name": "ring compass",
+    "links": [
+      "linkou0000000028"
+    ],
+    "x": 160,
+    "y": 1850,
+    "wires": [
+      [
+        "switch000000006b"
+      ]
+    ],
+    "id": "linkin000000006a",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "switch",
+    "name": "mode = compass?",
+    "property": "ringMode",
+    "propertyType": "flow",
+    "rules": [
+      {
+        "t": "eq",
+        "v": "compass",
+        "vt": "str"
+      }
+    ],
+    "checkall": "false",
+    "repair": false,
+    "outputs": 1,
+    "x": 360,
+    "y": 1850,
+    "id": "switch000000006b",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "functi000000006c"
+      ]
+    ],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "function",
+    "name": "joystick → compass",
+    "func": "// Light the LED the joystick points at, like a compass needle.\n// LED 0 is at the top (12 o'clock), numbers go clockwise.\nconst N = 12;\nconst bright = flow.get('ledBrightness');\nconst { x, y } = msg.payload;                     // both -100..+100\n\nconst leds = Array.from({ length: N }, () => [0, 0, 0]);\nconst strength = Math.min(1, Math.hypot(x, y) / 100);\n\nif (strength === 0) {\n    // stick centred: show four dim marks at 12, 3, 6 and 9 o'clock\n    for (let i = 0; i < N; i += 3) leds[i] = [20, 20, 20];\n} else {\n    const angle = (Math.atan2(x, y) * 180 / Math.PI + 360) % 360;   // 0° = up\n    const i = Math.round(angle / 360 * N) % N;\n    const colour = [255 * strength, 120 * (1 - strength), 255 * (1 - strength)];\n    leds[i] = colour;\n    leds[(i + 1) % N] = colour.map(v => v * 0.2);                   // soft neighbours\n    leds[(i + N - 1) % N] = colour.map(v => v * 0.2);\n}\nmsg.payload = leds.map(c => c.map(v => Math.round(v * bright)));\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 580,
+    "y": 1850,
+    "id": "functi000000006c",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "wspixx000000006d"
+      ]
+    ],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "ws2812-pi5",
+    "name": "12× WS2812 (SPI · GPIO10)",
+    "numLeds": 12,
+    "colorOrder": "GRB",
+    "x": 1210,
+    "y": 1750,
+    "id": "wspixx000000006d",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "comment",
+    "name": "Two ways to drive the ring",
+    "info": "- **Built-in effects** (rainbow, lava, pulse, sparkle, blink): send the effect name once,\n  the ws2812-pi5 node animates it by itself. These always run at full brightness.\n- **Custom modes** (temperature, compass): a small function node builds an array of\n  12 `[r, g, b]` values every time new sensor data arrives. Brightness = `flow.ledBrightness`.\n\nThe *switch* nodes in front of the functions make sure only the active mode draws.\nMode list and order: `flow.ringModes` in Settings.",
+    "x": 560,
+    "y": 1930,
+    "id": "commen000000006e",
+    "z": "hwtestrig_tab000",
+    "g": "groupx000000006f"
+  },
+  {
+    "type": "catch",
+    "name": "any error on this tab",
+    "scope": null,
+    "uncaught": false,
+    "x": 1960,
+    "y": 470,
+    "id": "catchx0000000070",
+    "z": "hwtestrig_tab000",
+    "wires": [
+      [
+        "debugx0000000071"
+      ]
+    ],
+    "g": "groupx0000000072"
+  },
+  {
+    "type": "debug",
+    "name": "errors",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "true",
+    "targetType": "full",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 2170,
+    "y": 470,
+    "id": "debugx0000000071",
+    "z": "hwtestrig_tab000",
+    "wires": [],
+    "g": "groupx0000000072"
+  }
+]
