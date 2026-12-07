@@ -16,7 +16,6 @@ What it exercises:
 | Traffic light LEDs | GPIO out | 24, 23, 18 |
 | 12× WS2812 ring | SPI | MOSI = GPIO10 |
 
-![groups](docs/flow-overview.svg)
 
 ---
 
